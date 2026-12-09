@@ -13,19 +13,19 @@
 </g>
 
 <text class="display" x="24" y="56" font-size="34" fill="#000000">LANGUAGES</text>
-<g><polygon points="36,82 243.98994221997822,82 231.98994221997822,122 24,122" fill="#000000" stroke="#F3F4F6" stroke-width="3"/><polygon points="243.98994221997822,82 279.3688288034412,82 267.3688288034412,122 231.98994221997822,122" fill="#BB0000" stroke="#F3F4F6" stroke-width="3"/><polygon points="279.3688288034412,82 291.51423518243377,82 279.51423518243377,122 267.3688288034412,122" fill="#006B3F" stroke="#F3F4F6" stroke-width="3"/><polygon points="291.51423518243377,82 300.0080623355606,82 288.0080623355606,122 279.51423518243377,122" fill="#6B7280" stroke="#F3F4F6" stroke-width="3"/><polygon points="300.0080623355606,82 308.4086531816531,82 296.4086531816531,122 288.0080623355606,122" fill="#9CA3AF" stroke="#F3F4F6" stroke-width="3"/><polygon points="308.4086531816531,82 316.4086531816531,82 304.4086531816531,122 296.4086531816531,122" fill="#C9CDD3" stroke="#F3F4F6" stroke-width="3"/></g>
+<g><polygon points="36,82 244.64493166523567,82 232.64493166523567,122 24,122" fill="#000000" stroke="#F3F4F6" stroke-width="3"/><polygon points="244.64493166523567,82 279.7020187944069,82 267.7020187944069,122 232.64493166523567,122" fill="#BB0000" stroke="#F3F4F6" stroke-width="3"/><polygon points="279.7020187944069,82 291.73695292505187,82 279.73695292505187,122 267.7020187944069,122" fill="#006B3F" stroke="#F3F4F6" stroke-width="3"/><polygon points="291.73695292505187,82 300.15352188249534,82 288.15352188249534,122 279.73695292505187,122" fill="#6B7280" stroke="#F3F4F6" stroke-width="3"/><polygon points="300.15352188249534,82 308.4777025921743,82 296.4777025921743,122 288.15352188249534,122" fill="#9CA3AF" stroke="#F3F4F6" stroke-width="3"/><polygon points="308.4777025921743,82 316.4777025921743,82 304.4777025921743,122 296.4777025921743,122" fill="#C9CDD3" stroke="#F3F4F6" stroke-width="3"/></g>
 <polygon points="31,152 44,152 39,165 26,165" fill="#000000" stroke="#4B5563" stroke-width="0"/>
 <text class="sans" x="52" y="164" font-size="14" font-weight="600" fill="#000000">TypeScript</text>
-<text class="sans" x="186" y="164" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">69.8%</text>
+<text class="sans" x="186" y="164" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">70.1%</text>
 <polygon points="205,152 218,152 213,165 200,165" fill="#BB0000" stroke="#4B5563" stroke-width="0"/>
 <text class="sans" x="226" y="164" font-size="14" font-weight="600" fill="#000000">Kotlin</text>
-<text class="sans" x="360" y="164" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">11.9%</text>
+<text class="sans" x="360" y="164" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">11.8%</text>
 <polygon points="31,186 44,186 39,199 26,199" fill="#006B3F" stroke="#4B5563" stroke-width="0"/>
 <text class="sans" x="52" y="198" font-size="14" font-weight="600" fill="#000000">JavaScript</text>
-<text class="sans" x="186" y="198" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">4.1%</text>
+<text class="sans" x="186" y="198" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">4.0%</text>
 <polygon points="205,186 218,186 213,199 200,199" fill="#6B7280" stroke="#4B5563" stroke-width="0"/>
 <text class="sans" x="226" y="198" font-size="14" font-weight="600" fill="#000000">Liquid</text>
-<text class="sans" x="360" y="198" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">2.9%</text>
+<text class="sans" x="360" y="198" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">2.8%</text>
 <polygon points="31,220 44,220 39,233 26,233" fill="#9CA3AF" stroke="#4B5563" stroke-width="0"/>
 <text class="sans" x="52" y="232" font-size="14" font-weight="600" fill="#000000">Java</text>
 <text class="sans" x="186" y="232" font-size="13.5" fill="#4B5563" text-anchor="end" style="font-variant-numeric: tabular-nums">2.8%</text>
