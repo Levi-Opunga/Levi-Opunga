@@ -13,13 +13,13 @@
 </g>
 
 <text class="display" x="24" y="56" font-size="34" fill="#F5F5F5">LANGUAGES</text>
-<g><polygon points="36,82 247.132330534763,82 235.132330534763,122 24,122" fill="#F5F5F5" stroke="#16181C" stroke-width="3"/><polygon points="247.132330534763,82 280.9612341000356,82 268.9612341000356,122 235.132330534763,122" fill="#D42222" stroke="#16181C" stroke-width="3"/><polygon points="280.9612341000356,82 292.5869800684295,82 280.5869800684295,122 268.9612341000356,122" fill="#0E8A55" stroke="#16181C" stroke-width="3"/><polygon points="292.5869800684295,82 300.70868449192403,82 288.70868449192403,122 280.5869800684295,122" fill="#9CA3AF" stroke="#16181C" stroke-width="3"/><polygon points="300.70868449192403,82 308.7412373805898,82 296.7412373805898,122 288.70868449192403,122" fill="#6B7280" stroke="#16181C" stroke-width="3"/><polygon points="308.7412373805898,82 316.7412373805898,82 304.7412373805898,122 296.7412373805898,122" fill="#474B53" stroke="#16181C" stroke-width="3"/></g>
+<g><polygon points="36,82 245.5836584782819,82 233.5836584782819,122 24,122" fill="#F5F5F5" stroke="#16181C" stroke-width="3"/><polygon points="245.5836584782819,82 281.21149797673684,82 269.21149797673684,122 233.5836584782819,122" fill="#D42222" stroke="#16181C" stroke-width="3"/><polygon points="281.21149797673684,82 292.78788483299104,82 280.78788483299104,122 269.21149797673684,122" fill="#0E8A55" stroke="#16181C" stroke-width="3"/><polygon points="292.78788483299104,82 300.83989772930073,82 288.83989772930073,122 280.78788483299104,122" fill="#9CA3AF" stroke="#16181C" stroke-width="3"/><polygon points="300.83989772930073,82 308.83989772930073,82 296.83989772930073,122 288.83989772930073,122" fill="#6B7280" stroke="#16181C" stroke-width="3"/><polygon points="308.83989772930073,82 316.83989772930073,82 304.83989772930073,122 296.83989772930073,122" fill="#474B53" stroke="#16181C" stroke-width="3"/></g>
 <polygon points="31,152 44,152 39,165 26,165" fill="#F5F5F5" stroke="#9CA3AF" stroke-width="0"/>
 <text class="sans" x="52" y="164" font-size="14" font-weight="600" fill="#F5F5F5">TypeScript</text>
-<text class="sans" x="186" y="164" font-size="13.5" fill="#9CA3AF" text-anchor="end" style="font-variant-numeric: tabular-nums">70.8%</text>
+<text class="sans" x="186" y="164" font-size="13.5" fill="#9CA3AF" text-anchor="end" style="font-variant-numeric: tabular-nums">70.1%</text>
 <polygon points="205,152 218,152 213,165 200,165" fill="#D42222" stroke="#9CA3AF" stroke-width="0"/>
 <text class="sans" x="226" y="164" font-size="14" font-weight="600" fill="#F5F5F5">Kotlin</text>
-<text class="sans" x="360" y="164" font-size="13.5" fill="#9CA3AF" text-anchor="end" style="font-variant-numeric: tabular-nums">11.3%</text>
+<text class="sans" x="360" y="164" font-size="13.5" fill="#9CA3AF" text-anchor="end" style="font-variant-numeric: tabular-nums">11.9%</text>
 <polygon points="31,186 44,186 39,199 26,199" fill="#0E8A55" stroke="#9CA3AF" stroke-width="0"/>
 <text class="sans" x="52" y="198" font-size="14" font-weight="600" fill="#F5F5F5">JavaScript</text>
 <text class="sans" x="186" y="198" font-size="13.5" fill="#9CA3AF" text-anchor="end" style="font-variant-numeric: tabular-nums">3.9%</text>
